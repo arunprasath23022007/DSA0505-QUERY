@@ -1,0 +1,17 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> 
+===== RESTART: C:/Users/arunp/OneDrive/Documents/DSA0505 QUERY PRO/EXP 2.py ====
+Job History Details:
+   EMPLOYEE_ID    JOB_ID
+0          201   IT_PROG
+1          202  ST_CLERK
+2          201    SA_REP
+3          203   AD_ASST
+4          202    MK_REP
+5          204   IT_PROG
+6          205    SA_REP
+7          205    HR_REP
+
+Employee IDs who have done 2 or more jobs:
+[201, 202, 205]
