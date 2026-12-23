@@ -1,0 +1,9 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> 
+=========== RESTART: C:/Users/arunp/OneDrive/Documents/QPDS/EXP 3.py ===========
+    job_id                      job_title  min_salary  max_salary
+2   SA_REP           Sales Representative        6000       12000
+0  IT_PROG                     Programmer        4000       10000
+3   MK_MAN              Marketing Manager        9000       15000
+1    AD_VP  Administration Vice President       15000       30000
